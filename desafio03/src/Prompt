@@ -1,0 +1,2 @@
+Prompt:
+Preciso conectar meu sistema Java a uma API externa que usa autenticação por token. Não vou compartilhar meu token real aqui, mas poderia me mostrar boas práticas para armazenar esse valor com segurança (sem deixar no código) e um exemplo simples de como fazer a requisição em Java?
